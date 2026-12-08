@@ -1,5 +1,7 @@
 # OpenBao — Secret Management Documentation
 
+<img src="https://kifarunix.com/wp-content/uploads/2026/04/openbao-kubernetes-auth-on-openshift.png" alt="Logo" width="1000">
+
 OpenBao ကို အသုံးပြု၍ Application Credentials, Database Passwords, API Keys, TLS Certificates နှင့် အခြား Sensitive Information များကို စနစ်တကျ စီမံခန့်ခွဲနိုင်ရန် ရည်ရွယ်ထားသော Technical Documentation ဖြစ်သည်။
 
 ဤ Repository တွင် OpenBao Installation, Server Configuration, Security Hardening, User Management, Access Control နှင့် Application Integration အတွက် လိုအပ်သော လုပ်ဆောင်ချက်များကို အဆင့်လိုက် စုစည်းထားသည်။ System Administrator, DevOps Engineer နှင့် Developer များအတွက် Reference Guide အဖြစ် အသုံးပြုနိုင်သည်။
